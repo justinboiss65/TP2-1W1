@@ -1,0 +1,346 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  font-family: "Inter", serif;
+  color: var(--text-color);
+  transition: 0.2s;
+}
+
+/* Les variables pour le thème par défaut */
+:root {
+  --text-color: #ddfafb;
+  --line-color: #40454d;
+  --highlight: #32a9e4;
+  --bg-color-1: #090a12;
+  --bg-color-2: #161b27;
+  --moon-visible: none;
+  --sun-visible: block;
+  --gradient-top: 0 0 25px -25px var(--bg-color-2);
+  --gradient-bottom: 0 0 25px 25px var(--bg-color-2);
+}
+/* Les variables pour le thème sombre */
+.dark {
+  --text-color: #ddfafb;
+  --line-color: #40454d;
+  --bg-color-1: #090a12;
+  --bg-color-2: #161b27;
+  --moon-visible: none;
+  --sun-visible: block;
+  --gradient-top: 0 0 25px -25px var(--bg-color-2);
+  --gradient-bottom: 0 0 25px 25px var(--bg-color-2);
+}
+/* Les variable pour le thème clair */
+.light {
+  --text-color: #090a12;
+  --line-color: #40454d;
+  --bg-color-1: #c9edff;
+  --bg-color-2: #ffffff;
+  --moon-visible: block;
+  --sun-visible: none;
+  --gradient-bottom: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000d20;
+}
+main {
+  width: 100%;
+  max-width: 1920px;
+  margin: auto;
+  overflow: hidden;
+}
+body {
+  background-color: var(--bg-color-1);
+}
+section {
+  padding: 45px 10%;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+h2 {
+  padding-top: 140px;
+  margin-top: -140px;
+  z-index: 2;
+}
+h2:not(#propos) {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  font-size: 45px;
+  font-weight: normal;
+  font-style: italic;
+}
+h2:not(#propos)::before {
+  content: "";
+  margin-right: 40px;
+  height: 5px;
+  max-width: 600px;
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--line-color);
+}
+h2:not(#propos)::after {
+  content: "";
+  margin-left: 40px;
+  height: 5px;
+  max-width: 600px;
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--line-color);
+}
+h2 span {
+  transition: padding-left 0s;
+}
+h2 span a {
+  font-style: italic;
+  margin-right: 10px;
+  margin-right: -30px;
+  color: var(--text-color);
+  opacity: 0;
+  z-index: 1;
+  width: 30px;
+}
+h2 span:hover {
+  margin-left: -10px;
+  padding-left: 10px;
+}
+h2 span:hover a {
+  display: inline;
+  margin-right: 10px;
+  opacity: 0.5;
+}
+h2 span a:hover {
+  opacity: 1;
+}
+a {
+  text-decoration: none;
+}
+
+/*------------------*/
+/*      HEADER      */
+/*------------------*/
+header {
+  margin: auto;
+  position: fixed;
+  top: 0px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  z-index: 15;
+}
+header #header-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1920px;
+  padding: 10px 10%;
+  box-sizing: border-box;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+nav a {
+  font-size: 22px;
+  text-decoration: none;
+  color: #ddfafb;
+  border-radius: 2500px;
+  margin: 3px;
+  padding: 7px;
+  box-shadow: 0px 0px 0px 0px var(--highlight);
+  background: none;
+  transition: background-color 0.4s;
+}
+nav a:hover {
+  text-shadow: 0 0 10px var(--highlight);
+  /* Si c'est trop grand ça marche */
+  border-radius: 2500px;
+  box-shadow: 0px 0px 0px 2px var(--highlight);
+}
+nav a:active {
+  background-color: var(--highlight);
+  transition: background-color 0.1s;
+}
+nav button {
+  background: none;
+  border: none;
+}
+nav ion-icon {
+  width: 32px;
+  height: 32px;
+  color: #ddfafb;
+  box-shadow: 0px 0px 0px 0px var(--highlight);
+  margin: 3px;
+  padding: 3px;
+  border-radius: 2500px;
+  display: block;
+}
+nav ion-icon:hover {
+  font-weight: bold;
+  cursor: pointer;
+  /* Comme text shadow mais pour des formes complexes */
+  filter: drop-shadow(var(--highlight) 0 0 10px);
+  box-shadow: 0px 0px 0px 2px var(--highlight);
+  padding: 6px;
+  margin: 0px;
+  box-sizing: border-box;
+  border-radius: 2500px;
+}
+nav ion-icon:active {
+  background-color: var(--highlight);
+}
+
+.scrolled {
+  background-color: var(--bg-color-2);
+  box-shadow: var(--highlight) 0 2px 0;
+}
+.scrolled #header-brand svg {
+  width: 75px;
+  height: 75px;
+}
+.scrolled #header-brand p {
+  font-size: 22px;
+  width: 100px;
+  color: var(--text-color);
+}
+.scrolled a,
+.scrolled ion-icon {
+  color: var(--text-color);
+}
+
+#header-brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+#header-brand svg {
+  width: 150px;
+  height: 150px;
+}
+#header-brand p {
+  font-size: 36px;
+  width: 160px;
+  height: fit-content;
+  color: #ddfafb;
+}
+#moon {
+  display: var(--moon-visible);
+}
+#sun {
+  display: var(--sun-visible);
+}
+
+/*------------------*/
+/*     À PROPOS     */
+/*------------------*/
+#sec-propos {
+  /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background */
+  background:
+    linear-gradient(hsl(229, 100%, 9%, 0.6)),
+    fixed url("../img/kanenori-moon-6365467.jpg") 0 0 no-repeat;
+
+  background-size: 115%;
+  background-position: calc(10%) calc(70%);
+  height: 25vw;
+  height: 675px;
+  width: 100%;
+  max-width: 1920px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  box-sizing: border-box;
+  padding-bottom: 95px;
+}
+#sec-propos h2 {
+  width: fit-content;
+}
+#sec-propos h2 span {
+  font-size: 60px;
+  color: #ddfafb;
+}
+#sec-propos h2 span a {
+  font-style: italic;
+  margin-right: -40px;
+  color: #ddfafb;
+  opacity: 0;
+  z-index: 1;
+  width: 40px;
+}
+#sec-propos h2 span:hover a {
+  display: inline;
+  margin-right: 10px;
+  opacity: 0.5;
+}
+#sec-propos h2 span a:hover {
+  opacity: 1;
+}
+#sec-propos p {
+  margin-top: 25px;
+  width: 600px;
+  font-size: 20px;
+  line-height: 150%;
+  color: #ddfafb;
+}
+
+/*------------------*/
+/*     PARCOURS     */
+/*------------------*/
+#sec-parcours {
+  box-shadow: 0px 0px 25px 25px var(--bg-color-1);
+}
+#sec-parcours table {
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+  border-collapse: collapse;
+}
+#sec-parcours thead td {
+  font-weight: bolder;
+  color: var(--highlight);
+}
+#sec-parcours td {
+  padding: 10px;
+}
+#sec-parcours td:nth-of-type(1) {
+  width: 10%;
+  text-align: center;
+}
+#sec-parcours td:nth-of-type(2),
+#sec-parcours td:nth-of-type(3) {
+  width: 25%;
+}
+#sec-parcours td:nth-of-type(4) {
+  width: 40%;
+}
+
+/*------------------*/
+/*      GUIDES      */
+/*------------------*/
+#sec-guides {
+  box-shadow: var(--gradient-top);
+  box-shadow: var(--gradient-bottom);
+  background-color: var(--bg-color-2);
+  margin: 50px auto;
+  position: relative;
+}
+#sec-guides h3 {
+  font-size: 35px;
+}
+#sec-guides p {
+  margin-top: 25px;
+  width: 600px;
+  font-size: 20px;
+  line-height: 150%;
+}
