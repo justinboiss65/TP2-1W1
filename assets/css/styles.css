@@ -5,6 +5,7 @@
   font-family: "Inter", serif;
   color: var(--text-color);
   transition: 0.2s;
+  line-height: 150%;
 }
 
 /* Les variables pour le thème par défaut */
@@ -116,6 +117,7 @@ h2 span:hover a {
 }
 h2 span a:hover {
   opacity: 1;
+  color: var(--highlight);
 }
 a {
   text-decoration: none;
@@ -140,9 +142,9 @@ header #header-content {
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  width: 100%;
-  max-width: 1920px;
-  padding: 10px 10%;
+  width: 80%;
+  max-width: 1536px;
+  padding: 10px;
   box-sizing: border-box;
 }
 nav {
@@ -163,9 +165,7 @@ nav a {
   transition: background-color 0.4s;
 }
 nav a:hover {
-  text-shadow: 0 0 10px var(--highlight);
-  /* Si c'est trop grand ça marche */
-  border-radius: 2500px;
+  border-radius: 2500px; /* Si c'est trop grand ça marche */
   box-shadow: 0px 0px 0px 2px var(--highlight);
 }
 nav a:active {
@@ -189,8 +189,6 @@ nav ion-icon {
 nav ion-icon:hover {
   font-weight: bold;
   cursor: pointer;
-  /* Comme text shadow mais pour des formes complexes */
-  filter: drop-shadow(var(--highlight) 0 0 10px);
   box-shadow: 0px 0px 0px 2px var(--highlight);
   padding: 6px;
   margin: 0px;
@@ -250,7 +248,6 @@ nav ion-icon:active {
   background:
     linear-gradient(hsl(229, 100%, 9%, 0.6)),
     fixed url("../img/kanenori-moon-6365467.jpg") 0 0 no-repeat;
-
   background-size: 115%;
   background-position: calc(10%) calc(70%);
   height: 25vw;
@@ -286,12 +283,12 @@ nav ion-icon:active {
 }
 #sec-propos h2 span a:hover {
   opacity: 1;
+  color: var(--highlight);
 }
 #sec-propos p {
   margin-top: 25px;
   width: 600px;
   font-size: 20px;
-  line-height: 150%;
   color: #ddfafb;
 }
 
@@ -311,6 +308,7 @@ nav ion-icon:active {
   color: var(--highlight);
 }
 #sec-parcours td {
+  font-size: 22px;
   padding: 10px;
 }
 #sec-parcours td:nth-of-type(1) {
@@ -328,9 +326,43 @@ nav ion-icon:active {
 /*------------------*/
 /*      GUIDES      */
 /*------------------*/
+.guides div {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.guides-thumbnails {
+  overflow: hidden;
+  width: 400px;
+  height: auto;
+  border-radius: 20px;
+  position: relative;
+}
+.guides-thumbnails img {
+  width: 400px;
+  height: auto;
+}
+.guides-thumbnails ion-icon {
+  position: relative;
+  z-index: 5;
+  bottom: calc(50% - 25px);
+  left: calc(50% - 25px);
+  color: #090a12;
+  width: 50px;
+  height: 50px;
+  opacity: 0;
+}
+.guides-thumbnails:hover img {
+  filter: blur(5px); /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/blur#associated_properties_and_functions */
+}
+.guides-thumbnails:hover ion-icon {
+  opacity: 1;
+}
+
 #sec-guides {
-  box-shadow: var(--gradient-top);
-  box-shadow: var(--gradient-bottom);
+  box-shadow: var(--gradient-top); /* Si en light mode, le gradient n'affiche pas */
+  box-shadow: var(--gradient-bottom); /* Si en light mode, le gradient n'affiche pas */
   background-color: var(--bg-color-2);
   margin: 50px auto;
   position: relative;
@@ -339,8 +371,6 @@ nav ion-icon:active {
   font-size: 35px;
 }
 #sec-guides p {
-  margin-top: 25px;
   width: 600px;
-  font-size: 20px;
-  line-height: 150%;
+  font-size: 22px;
 }
