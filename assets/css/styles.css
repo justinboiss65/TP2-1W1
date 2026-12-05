@@ -34,7 +34,7 @@
 /* Les variable pour le thème clair */
 .light {
   --text-color: #090a12;
-  --line-color: #40454d;
+  --line-color: #cad5e2;
   --bg-color-1: #fafafa;
   --bg-color-2: #e5f1f8;
   --moon-visible: block;
@@ -152,6 +152,7 @@ nav {
   flex-direction: row;
   align-items: center;
   gap: 30px;
+  position: relative;
 }
 nav a {
   font-size: 22px;
@@ -203,6 +204,16 @@ nav ion-icon:hover {
   border-radius: 2500px;
   color: var(--highlight);
 }
+nav:has(ion-icon:hover) #sun,
+nav:has(ion-icon:hover) #moon {
+  opacity: 0;
+  position: absolute;
+}
+nav:has(ion-icon:hover) #sun-fill,
+nav:has(ion-icon:hover) #moon-fill {
+  opacity: 1;
+  position: static;
+}
 nav ion-icon:active {
   background-color: var(--highlight);
 }
@@ -241,11 +252,23 @@ nav ion-icon:active {
   height: fit-content;
   color: #ddfafb;
 }
-#moon {
+#moon,
+#moon-fill {
   display: var(--moon-visible);
 }
-#sun {
+#moon-fill {
+  opacity: 0;
+  position: absolute;
+  bottom: calc(50% - 22px);
+}
+#sun,
+#sun-fill {
   display: var(--sun-visible);
+}
+#sun-fill {
+  opacity: 0;
+  position: absolute;
+  bottom: calc(50% - 22px);
 }
 
 /*------------------*/
@@ -433,22 +456,20 @@ nav ion-icon:active {
 .poeme img {
   width: 100%;
   z-index: 5;
-}
-.poeme h3 {
-  padding-top: 140px;
-  margin-top: -140px;
+  box-shadow: 0 3px 0 var(--highlight);
 }
 .poeme h3 span {
   transition: padding-left 0s;
+  color: #ddfafb;
 }
 .poeme h3 span a {
   font-style: italic;
   margin-right: 10px;
-  margin-right: -22px;
-  color: var(--text-color);
+  margin-right: -17px;
+  color: #ddfafb;
   opacity: 0;
   z-index: 1;
-  width: 22px;
+  width: 17px;
 }
 .poeme h3 span:hover {
   margin-left: -10px;
@@ -466,65 +487,60 @@ nav ion-icon:active {
 .poeme p:not(:last-child) {
   margin-bottom: 20px;
 }
-.poemeContent {
-  padding: 0 40px;
-  box-sizing: border-box;
-}
 .poemeTop {
+  position: relative;
+}
+.poemeTopTitle {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 30px;
-  margin-top: -90px;
-}
-.poemeTop p {
-  color: var(--highlight);
+  /* margin-bottom: 30px; */
   font-style: italic;
+  position: absolute;
+  width: 100%;
+  padding: 0 40px;
+  box-sizing: border-box;
+  bottom: 5%;
+}
+.poemeTopTitle p {
+  color: var(--highlight);
   margin: 0;
   opacity: 1;
   font-size: 20px;
+  position: relative;
 }
-.poemeText {
+.poemeTextTitle {
   position: relative;
   z-index: 2;
-  margin: 50px 0 20px;
+  margin: 50px 0 0;
+}
+.poemeText {
+  padding: 30px 40px 40px;
+  box-sizing: border-box;
 }
 
 #poemeGallery {
-  display: grid;
-  grid-template-rows: auto auto auto auto;
-  grid-template-columns: 1fr 1fr;
-  grid-template-areas:
-    "poeme1 poeme2"
-    "poeme3 poeme4"
-    "poeme5 poeme6"
-    "poeme7 poeme8";
+  display: flex;
+  flex-direction: row;
   gap: 30px;
   width: 100%;
   overflow: hidden;
 }
-#poeme1 {
-  grid-area: poeme1;
+.poemeCol {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
-#poeme2 {
-  grid-area: poeme2;
-}
-#poeme3 {
-  grid-area: poeme3;
-}
-#poeme4 {
-  grid-area: poeme4;
-}
-#poeme5 {
-  grid-area: poeme5;
-}
-#poeme6 {
-  grid-area: poeme6;
-}
-#poeme7 {
-  grid-area: poeme7;
-}
-#poeme8 {
-  grid-area: poeme8;
+
+/*------------------*/
+/*      VIDÉO       */
+/*------------------*/
+#sec-video iframe {
+  width: 40vw;
+  max-width: 1536px;
+  height: 22.5vw;
+  border-radius: 20px;
+  border: none;
+  margin: 0 25%;
 }
