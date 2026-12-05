@@ -35,8 +35,8 @@
 .light {
   --text-color: #090a12;
   --line-color: #40454d;
-  --bg-color-1: #c9edff;
-  --bg-color-2: #ffffff;
+  --bg-color-1: #fafafa;
+  --bg-color-2: #e5f1f8;
   --moon-visible: block;
   --sun-visible: none;
   --gradient-bottom: none;
@@ -162,15 +162,22 @@ nav a {
   padding: 7px;
   box-shadow: 0px 0px 0px 0px var(--highlight);
   background: none;
-  transition: background-color 0.4s;
+  transition:
+    background-color 0.4s,
+    all 0.2s;
 }
 nav a:hover {
   border-radius: 2500px; /* Si c'est trop grand ça marche */
   box-shadow: 0px 0px 0px 2px var(--highlight);
+  margin: 0;
+  padding: 10px;
+  color: var(--highlight);
 }
 nav a:active {
   background-color: var(--highlight);
-  transition: background-color 0.1s;
+  transition:
+    background-color 0.1s,
+    all 0.2s;
 }
 nav button {
   background: none;
@@ -194,6 +201,7 @@ nav ion-icon:hover {
   margin: 0px;
   box-sizing: border-box;
   border-radius: 2500px;
+  color: var(--highlight);
 }
 nav ion-icon:active {
   background-color: var(--highlight);
@@ -331,27 +339,63 @@ nav ion-icon:active {
   flex-direction: row;
   justify-content: space-between;
 }
+.guides h3 {
+  margin-bottom: 30px;
+  padding-top: 140px;
+  margin-top: -140px;
+}
+.guides h3 span {
+  transition: padding-left 0s;
+}
+.guides h3 span a {
+  font-style: italic;
+  margin-right: 10px;
+  margin-right: -22px;
+  color: var(--text-color);
+  opacity: 0;
+  z-index: 1;
+  width: 22px;
+}
+.guides h3 span:hover {
+  margin-left: -10px;
+  padding-left: 10px;
+}
+.guides h3 span:hover a {
+  display: inline;
+  margin-right: 10px;
+  opacity: 0.5;
+}
+.guides h3 span a:hover {
+  opacity: 1;
+  color: var(--highlight);
+}
 
 .guides-thumbnails {
   overflow: hidden;
   width: 400px;
-  height: auto;
+  height: 565px;
   border-radius: 20px;
   position: relative;
+  box-shadow: 0 0 0 5px var(--text-color);
 }
 .guides-thumbnails img {
-  width: 400px;
+  width: 100%;
+  height: 100%;
   height: auto;
 }
 .guides-thumbnails ion-icon {
   position: relative;
   z-index: 5;
-  bottom: calc(50% - 25px);
+  bottom: calc(60% - 25px);
   left: calc(50% - 25px);
   color: #090a12;
   width: 50px;
   height: 50px;
   opacity: 0;
+}
+.guides-thumbnails:hover {
+  box-shadow: 0 0 0 5px var(--highlight);
+  background-color: #fff;
 }
 .guides-thumbnails:hover img {
   filter: blur(5px); /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/blur#associated_properties_and_functions */
@@ -373,4 +417,114 @@ nav ion-icon:active {
 #sec-guides p {
   width: 600px;
   font-size: 22px;
+}
+
+/*------------------*/
+/*      POEMES      */
+/*------------------*/
+.poeme {
+  width: 100%;
+  height: fit-content;
+  border-radius: 20px;
+  background-color: var(--bg-color-2);
+  font-size: 22px;
+  overflow: hidden;
+}
+.poeme img {
+  width: 100%;
+  z-index: 5;
+}
+.poeme h3 {
+  padding-top: 140px;
+  margin-top: -140px;
+}
+.poeme h3 span {
+  transition: padding-left 0s;
+}
+.poeme h3 span a {
+  font-style: italic;
+  margin-right: 10px;
+  margin-right: -22px;
+  color: var(--text-color);
+  opacity: 0;
+  z-index: 1;
+  width: 22px;
+}
+.poeme h3 span:hover {
+  margin-left: -10px;
+  padding-left: 10px;
+}
+.poeme h3 span:hover a {
+  display: inline;
+  margin-right: 10px;
+  opacity: 0.5;
+}
+.poeme h3 span a:hover {
+  opacity: 1;
+  color: var(--highlight);
+}
+.poeme p:not(:last-child) {
+  margin-bottom: 20px;
+}
+.poemeContent {
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+.poemeTop {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  margin-top: -90px;
+}
+.poemeTop p {
+  color: var(--highlight);
+  font-style: italic;
+  margin: 0;
+  opacity: 1;
+  font-size: 20px;
+}
+.poemeText {
+  position: relative;
+  z-index: 2;
+  margin: 50px 0 20px;
+}
+
+#poemeGallery {
+  display: grid;
+  grid-template-rows: auto auto auto auto;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "poeme1 poeme2"
+    "poeme3 poeme4"
+    "poeme5 poeme6"
+    "poeme7 poeme8";
+  gap: 30px;
+  width: 100%;
+  overflow: hidden;
+}
+#poeme1 {
+  grid-area: poeme1;
+}
+#poeme2 {
+  grid-area: poeme2;
+}
+#poeme3 {
+  grid-area: poeme3;
+}
+#poeme4 {
+  grid-area: poeme4;
+}
+#poeme5 {
+  grid-area: poeme5;
+}
+#poeme6 {
+  grid-area: poeme6;
+}
+#poeme7 {
+  grid-area: poeme7;
+}
+#poeme8 {
+  grid-area: poeme8;
 }

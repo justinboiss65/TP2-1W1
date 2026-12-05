@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <link rel="icon" href="./assets/img/logo-fan.svg" />
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" defer></script>
     <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js" defer></script>
     <script src="./assets/js/script.js" defer></script>
@@ -83,7 +84,7 @@
       <div id="paralax-part">
         <section id="sec-propos">
           <h2 id="propos">
-            <span><a href="#propos">#</a>Qui est Stéphane</span>
+            <span><a href="#propos">#</a>Qui est Stéphane?</span>
           </h2>
           <p>
             Né en France, je l'ai quittée pour Montréal à 4 ans, ville qui ne m'a pas lâché depuis. J'étudie présentement en Parcours enrichi à
@@ -133,7 +134,9 @@
           <span><a href="#guides">#</a>Guide</span>
         </h2>
         <div id="guide1" class="guides">
-          <h3>Introduction à l'intégration de contour</h3>
+          <h3 id="contour">
+            <span><a href="#contour">#</a>Introduction à l'intégration de contour</span>
+          </h3>
           <div>
             <p>
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam fugiat perspiciatis explicabo sunt aliquam quibusdam expedita tenetur,
@@ -152,275 +155,307 @@
           <span><a href="#poemes">#</a>Poèmes</span>
         </h2>
         <div id="poemeGallery">
-          <div>
+          <div id="poeme1" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Hommage en sizain strict</h3>
+                <h3>
+                  <span><a href="#poeme1">#</a>Hommage en sizain strict</span>
+                </h3>
                 <p>6 novembre 2026</p>
               </div>
-              <p>
-                Silhouette ombragée, embrumée et fondue, <br />
-                Hors de moi ton éloge, ici vit ta mémoire. <br />
-                Antan tu composas cette œuvre que j'ai lue <br />
-                Régalant yeux et muse, intemporel grimoire. <br />
-                Ah! Conte-nous encore une incroyable histoire, <br />
-                Mais te voilà joignant ta cache disparue!
-              </p>
+              <div class="poemeText">
+                <p>
+                  Silhouette ombragée, embrumée et fondue, <br />
+                  Hors de moi ton éloge, ici vit ta mémoire. <br />
+                  Antan tu composas cette œuvre que j'ai lue <br />
+                  Régalant yeux et muse, intemporel grimoire. <br />
+                  Ah! Conte-nous encore une incroyable histoire, <br />
+                  Mais te voilà joignant ta cache disparue!
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme2" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Lettre à Nelligan</h3>
+                <h3>
+                  <span><a href="#poeme2">#</a>Lettre à Nelligan</span>
+                </h3>
                 <p>11 septembre 2026</p>
               </div>
-              <p>
-                Je parcourus toute la ville, <br />
-                Attiré par le Mont-Royal. <br />
-                Son sein m'offrit un lieu tranquille <br />
-                Me soufflant ton mémorial.
-              </p>
-              <p>
-                Le ciel me rappelait tes mille <br />
-                Écrits en ce jour pluvial. <br />
-                Je parcourus toute la ville, <br />
-                Attiré par le Mont-Royal.
-              </p>
-              <p>
-                Trop tôt fana ta chlorophylle, <br />
-                Un printemps de vie automnal; <br />
-                Tu n'avais pas vingt ans… Émile… <br />
-                Que fut la cause de ton mal?
-              </p>
-              <p>
-                J'ai longtemps parcouru la ville ― et tes poèmes, <br />
-                Fruits de ton grand esprit corrompu par Achlys. <br />
-                Dans ce pesant désert de pleurs et chrysanthèmes, <br />
-                La joie existait rare, ainsi qu'une oasis,
-              </p>
-              <p>
-                Car déjà, dès mon âge, avait lieu ton baptême : <br />
-                Des maux en tête, en main quelques myosotis, <br />
-                Ton naufrage t'a fait subir leurs anathèmes; <br />
-                Renvoyé chez Joseph prier Dame de Lys.
-              </p>
-              <p>
-                Ton dernier mot fut gai, dans un vain exutoire, <br />
-                Oh! si gai qu'il sembla blanchir tous tes déboires! <br />
-                Mais la neige avait trop neigé sur ton printemps.
-              </p>
-              <p>
-                Ce soir, le Mont-Royal gouverne tous mes songes : <br />
-                Car tel toi j'écris morne, ivre aux mots qui me rongent, <br />
-                Tel toi je mourrai mal, Émile Nelligan.
-              </p>
+              <div class="poemeText">
+                <p>
+                  Je parcourus toute la ville, <br />
+                  Attiré par le Mont-Royal. <br />
+                  Son sein m'offrit un lieu tranquille <br />
+                  Me soufflant ton mémorial.
+                </p>
+                <p>
+                  Le ciel me rappelait tes mille <br />
+                  Écrits en ce jour pluvial. <br />
+                  Je parcourus toute la ville, <br />
+                  Attiré par le Mont-Royal.
+                </p>
+                <p>
+                  Trop tôt fana ta chlorophylle, <br />
+                  Un printemps de vie automnal; <br />
+                  Tu n'avais pas vingt ans… Émile… <br />
+                  Que fut la cause de ton mal?
+                </p>
+                <p>
+                  J'ai longtemps parcouru la ville ― et tes poèmes, <br />
+                  Fruits de ton grand esprit corrompu par Achlys. <br />
+                  Dans ce pesant désert de pleurs et chrysanthèmes, <br />
+                  La joie existait rare, ainsi qu'une oasis,
+                </p>
+                <p>
+                  Car déjà, dès mon âge, avait lieu ton baptême : <br />
+                  Des maux en tête, en main quelques myosotis, <br />
+                  Ton naufrage t'a fait subir leurs anathèmes; <br />
+                  Renvoyé chez Joseph prier Dame de Lys.
+                </p>
+                <p>
+                  Ton dernier mot fut gai, dans un vain exutoire, <br />
+                  Oh! si gai qu'il sembla blanchir tous tes déboires! <br />
+                  Mais la neige avait trop neigé sur ton printemps.
+                </p>
+                <p>
+                  Ce soir, le Mont-Royal gouverne tous mes songes : <br />
+                  Car tel toi j'écris morne, ivre aux mots qui me rongent, <br />
+                  Tel toi je mourrai mal, Émile Nelligan.
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme3" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Histoire sobre</h3>
+                <h3>
+                  <span><a href="#poeme3">#</a>Histoire sobre</span>
+                </h3>
                 <p>3 octobre 2026</p>
               </div>
-              <p>
-                Tu me vis en ce soir désirer les cieux,<br />
-                Sitôt tu me pris sous la cire de ton aile. <br />
-                Le crépuscule orné se dressant sous nos yeux, <br />
-                N'osait pas égaler ta splendeur éternelle.
-              </p>
-              <p>
-                Pieuse, tu me fis rencontrer les Dieux <br />
-                Pendant l'eucharistie, à travers ta prunelle. <br />
-                Nous volâmes si haut, amour insoucieux, <br />
-                Dans une ivresse folle et trop pulsionnelle.
-              </p>
-              <p>
-                Car notre idylle avait ardé plus que mon cœur : <br />
-                Ma santé, mon foyer, fondus sous la chaleur ; <br />
-                J'avais tout délaissé, pour toi ma Fiancée…
-              </p>
-              <p>
-                Et quand éclataient mes immanquables sanglots,<br />
-                Tu me charmais de tes larmes coulant à flots ; <br />
-                Ma reine de mes maux, tu fus ma Panacée.
-              </p>
+              <div class="poemeText">
+                <p>
+                  Tu me vis en ce soir désirer les cieux,<br />
+                  Sitôt tu me pris sous la cire de ton aile. <br />
+                  Le crépuscule orné se dressant sous nos yeux, <br />
+                  N'osait pas égaler ta splendeur éternelle.
+                </p>
+                <p>
+                  Pieuse, tu me fis rencontrer les Dieux <br />
+                  Pendant l'eucharistie, à travers ta prunelle. <br />
+                  Nous volâmes si haut, amour insoucieux, <br />
+                  Dans une ivresse folle et trop pulsionnelle.
+                </p>
+                <p>
+                  Car notre idylle avait ardé plus que mon cœur : <br />
+                  Ma santé, mon foyer, fondus sous la chaleur ; <br />
+                  J'avais tout délaissé, pour toi ma Fiancée…
+                </p>
+                <p>
+                  Et quand éclataient mes immanquables sanglots,<br />
+                  Tu me charmais de tes larmes coulant à flots ; <br />
+                  Ma reine de mes maux, tu fus ma Panacée.
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme4" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Tempête élégiaque</h3>
+                <h3>
+                  <span><a href="#poeme4">#</a>Tempête élégiaque</span>
+                </h3>
                 <p>2 octobre 2026</p>
               </div>
-              <p>
-                La flore s'enivrait devant ce lourd présage. <br />
-                ―J'allais, je revenais, nulle part tu n'étais. <br />
-                Tous les nids chancelaient; rouges-gorges, bleus geais, <br />
-                La faune pâlissait: le jour était d'orage.
-              </p>
-              <p>
-                Les nuages cendrés venaient à l'abordage <br />
-                Des soleils enfantins dessinés sur le grès. <br />
-                ―Mes appels résonnaient à travers les déblais. <br />
-                Les arbres succombaient du ciel rongé de rage.
-              </p>
-              <p>
-                Les passants se hâtaient sous le bombardement <br />
-                D'éclairs. D'autres aidaient, les couvrant bravement. <br />
-                ―Mes cheveux détrempés tombaient comme mes larmes.
-              </p>
-              <p>
-                Un homme s'écria dans sa sombre stupeur. <br />
-                ―Je vis tes yeux fermés, à gauche étaient tes armes. <br />
-                Le jour avait en lui la noirceur de mon cœur.
-              </p>
+              <div class="poemeText">
+                <p>
+                  La flore s'enivrait devant ce lourd présage. <br />
+                  ―J'allais, je revenais, nulle part tu n'étais. <br />
+                  Tous les nids chancelaient; rouges-gorges, bleus geais, <br />
+                  La faune pâlissait: le jour était d'orage.
+                </p>
+                <p>
+                  Les nuages cendrés venaient à l'abordage <br />
+                  Des soleils enfantins dessinés sur le grès. <br />
+                  ―Mes appels résonnaient à travers les déblais. <br />
+                  Les arbres succombaient du ciel rongé de rage.
+                </p>
+                <p>
+                  Les passants se hâtaient sous le bombardement <br />
+                  D'éclairs. D'autres aidaient, les couvrant bravement. <br />
+                  ―Mes cheveux détrempés tombaient comme mes larmes.
+                </p>
+                <p>
+                  Un homme s'écria dans sa sombre stupeur. <br />
+                  ―Je vis tes yeux fermés, à gauche étaient tes armes. <br />
+                  Le jour avait en lui la noirceur de mon cœur.
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme5" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Comptez si elles sont quatorze</h3>
+                <h3>
+                  <span><a href="#poeme5">#</a>Comptez si elles sont quatorze</span>
+                </h3>
                 <p>29 septembre 2026</p>
               </div>
-              <p>
-                Le premier vers commence au pouce, à la première <br />
-                Mais déjà la deuxième attachant à la paume <br />
-                Le pouce un peu perdu, se tournant vers l'index <br />
-                Pointant scrutant pinçant, de quoi s'enorgueillir
-              </p>
-              <p>
-                Étant déjà pourtant au bout de sa corniche <br />
-                Sautons sur le plus grand, qui s'exprime en scandant <br />
-                Des slogans que devrait éviter tout mineur <br />
-                Mais ce texte est justice, pas un de plus pour toi
-              </p>
-              <p>
-                Commencent les tercets sur les doigts désuets <br />
-                Annuaire annulaire oublié et pourtant <br />
-                Tu portes l'éternel à jamais en bijou <br />
-              </p>
-              <p>
-                Pour le dernier petit, plus grand choses à dire <br />
-                Tu finis le quintette, un peu éhontément <br />
-                Mon texte est tout tracée, ma main est toute écrit! <br />
-              </p>
-              <p>
-                ... <br />
-                ...
-              </p>
-              <p>
-                Mais je vous ai caché ces trois vers post scriptum <br />
-                Dernières phalanges formées par mon doigté : <br />
-                Révèleront en chœur ma polydactylie!
-              </p>
+              <div class="poemeText">
+                <p>
+                  Le premier vers commence au pouce, à la première <br />
+                  Mais déjà la deuxième attachant à la paume <br />
+                  Le pouce un peu perdu, se tournant vers l'index <br />
+                  Pointant scrutant pinçant, de quoi s'enorgueillir
+                </p>
+                <p>
+                  Étant déjà pourtant au bout de sa corniche <br />
+                  Sautons sur le plus grand, qui s'exprime en scandant <br />
+                  Des slogans que devrait éviter tout mineur <br />
+                  Mais ce texte est justice, pas un de plus pour toi
+                </p>
+                <p>
+                  Commencent les tercets sur les doigts désuets <br />
+                  Annuaire annulaire oublié et pourtant <br />
+                  Tu portes l'éternel à jamais en bijou <br />
+                </p>
+                <p>
+                  Pour le dernier petit, plus grand choses à dire <br />
+                  Tu finis le quintette, un peu éhontément <br />
+                  Mon texte est tout tracée, ma main est toute écrit! <br />
+                </p>
+                <p>
+                  ... <br />
+                  ...
+                </p>
+                <p>
+                  Mais je vous ai caché ces trois vers post scriptum <br />
+                  Dernières phalanges formées par mon doigté : <br />
+                  Révèleront en chœur ma polydactylie!
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme6" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Être heureux</h3>
+                <h3>
+                  <span><a href="#poeme6">#</a>Être heureux</span>
+                </h3>
                 <p>22 aout 2026</p>
               </div>
-              <p>
-                Hier encore j'étais un naïf, un heureux, <br />
-                Car au matin j'allais, léger sur mon vélo, <br />
-                Léger mais sérieux, vitesse de galop, <br />
-                Puis j'arrivai tranquille au cégep, courageux.
-              </p>
-              <p>
-                Ce matin à nouveau un semblant d'égaiement <br />
-                Car sur mon vieux vélo, la veille mis à neuf, <br />
-                Vitesse un peu réduite, à l'allure d'un bœuf, <br />
-                J'arrivai calmement à l'école, au devant.
-              </p>
-              <p>
-                Mais hier soir après cours, malheureux pneu crevé, <br />
-                J'ai tenté, j'ai pompé, rien marcha, j'ai marché, <br />
-                Affamé, fatigué, de quoi puis-je me plaindre?
-              </p>
-              <p>
-                Mais ce soir comme une farce, encore dégonflé, <br />
-                N'avais-je pas le droit d'espérer de gaieté? <br />
-                Le bonheur coûte cher, j'ai appris à le craindre.
-              </p>
+              <div class="poemeText">
+                <p>
+                  Hier encore j'étais un naïf, un heureux, <br />
+                  Car au matin j'allais, léger sur mon vélo, <br />
+                  Léger mais sérieux, vitesse de galop, <br />
+                  Puis j'arrivai tranquille au cégep, courageux.
+                </p>
+                <p>
+                  Ce matin à nouveau un semblant d'égaiement <br />
+                  Car sur mon vieux vélo, la veille mis à neuf, <br />
+                  Vitesse un peu réduite, à l'allure d'un bœuf, <br />
+                  J'arrivai calmement à l'école, au devant.
+                </p>
+                <p>
+                  Mais hier soir après cours, malheureux pneu crevé, <br />
+                  J'ai tenté, j'ai pompé, rien marcha, j'ai marché, <br />
+                  Affamé, fatigué, de quoi puis-je me plaindre?
+                </p>
+                <p>
+                  Mais ce soir comme une farce, encore dégonflé, <br />
+                  N'avais-je pas le droit d'espérer de gaieté? <br />
+                  Le bonheur coûte cher, j'ai appris à le craindre.
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme7" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Étude en vers presque libres</h3>
+                <h3>
+                  <span><a href="#poeme7">#</a>Étude en vers presque libres</span>
+                </h3>
                 <p>19 juillet 2026</p>
               </div>
-              <p>
-                Suspendu à la douce mélodie <br />
-                De l'harmonica de la flore. <br />
-                Mon petit cœur au rythme de mon corps <br />
-                S'agite, frénésie <br />
-                De hauteur et de mépris <br />
-                Je suis un être de chair et de vie!
-              </p>
-              <p>
-                Les sylphes jalousent ma liberté <br />
-                Alors elles guident les vagues <br />
-                À mon oreille comme dague <br />
-                Puis mon âme frappée <br />
-                De secours et de bonté <br />
-                Je suis un être au malheur embusqué!
-              </p>
-              <p>
-                Obnubilé plus que le ciel se noie, <br />
-                Je suis du corbeau noir et franc <br />
-                Vivant de mon meurtre qui m'a pourtant <br />
-                Échappé cette fois. <br />
-                Déjà les aigles je crois… <br />
-                Je suis un être sans aucun pourvoi!
-              </p>
+              <div class="poemeText">
+                <p>
+                  Suspendu à la douce mélodie <br />
+                  De l'harmonica de la flore. <br />
+                  Mon petit cœur au rythme de mon corps <br />
+                  S'agite, frénésie <br />
+                  De hauteur et de mépris <br />
+                  Je suis un être de chair et de vie!
+                </p>
+                <p>
+                  Les sylphes jalousent ma liberté <br />
+                  Alors elles guident les vagues <br />
+                  À mon oreille comme dague <br />
+                  Puis mon âme frappée <br />
+                  De secours et de bonté <br />
+                  Je suis un être au malheur embusqué!
+                </p>
+                <p>
+                  Obnubilé plus que le ciel se noie, <br />
+                  Je suis du corbeau noir et franc <br />
+                  Vivant de mon meurtre qui m'a pourtant <br />
+                  Échappé cette fois. <br />
+                  Déjà les aigles je crois… <br />
+                  Je suis un être sans aucun pourvoi!
+                </p>
+              </div>
             </div>
           </div>
-          <div>
+          <div id="poeme8" class="poeme">
             <img src="./assets/img/predra6_photos-candle-1646765_1920.jpg" alt="Image du premier poème" />
-            <div>
+            <div class="poemeContent">
               <div class="poemeTop">
-                <h3>Jour meilleur</h3>
+                <h3>
+                  <span><a href="#poeme8">#</a>Jour meilleur</span>
+                </h3>
                 <p>5 novembre 2025</p>
               </div>
-              <p>
-                Aujourd'hui plus qu'hier, cessera la rancœur <br />
-                La rage fuira rouge, la hargne vivra peur <br />
-                Le monde sera blanc, la vie connaitra joie <br />
-                Demain plutôt qu'hier, l'utopie enfin loi
-              </p>
-              <p>
-                Et quand je vois le gai Soleil s'illuminer <br />
-                Je fais place aux rêves, comme en ces doux étés <br />
-                Dans le cœur de l'hiver, je peux garder la foi <br />
-                Les étangs gisant gelés me laissent d'émoi <br />
-              </p>
-              <p>
-                N'est-ce pas ce dessein que veut tout un chacun <br />
-                Que l'absurde chaos, grand maitre des tempêtes <br />
-                Fasse lever la bise, pour siffler dans les fêtes <br />
-                N'est-ce pas ce demain que veut tout être humain?
-              </p>
-              <p>
-                Pourquoi tous les jours, à l'heure où les cieux rougissent <br />
-                L'humain libère-t-il son génie destructeur? <br />
-                Pourquoi règnent les pigeons comme les menteurs <br />
-                Quand erraient les colombes pacificatrices?
-              </p>
-              <p>
-                Aujourd'hui comme hier, se perpétuent les mœurs <br />
-                Le sang ruissèle rouge, les larmes choient en chœur <br />
-                L'horreur prospère noire, le mal reste vainqueur <br />
-                Se meurt mon cœur, mais demain, demain s'ra meilleur!
-              </p>
+              <div class="poemeText">
+                <p>
+                  Aujourd'hui plus qu'hier, cessera la rancœur <br />
+                  La rage fuira rouge, la hargne vivra peur <br />
+                  Le monde sera blanc, la vie connaitra joie <br />
+                  Demain plutôt qu'hier, l'utopie enfin loi
+                </p>
+                <p>
+                  Et quand je vois le gai Soleil s'illuminer <br />
+                  Je fais place aux rêves, comme en ces doux étés <br />
+                  Dans le cœur de l'hiver, je peux garder la foi <br />
+                  Les étangs gisant gelés me laissent d'émoi <br />
+                </p>
+                <p>
+                  N'est-ce pas ce dessein que veut tout un chacun <br />
+                  Que l'absurde chaos, grand maitre des tempêtes <br />
+                  Fasse lever la bise, pour siffler dans les fêtes <br />
+                  N'est-ce pas ce demain que veut tout être humain?
+                </p>
+                <p>
+                  Pourquoi tous les jours, à l'heure où les cieux rougissent <br />
+                  L'humain libère-t-il son génie destructeur? <br />
+                  Pourquoi règnent les pigeons comme les menteurs <br />
+                  Quand erraient les colombes pacificatrices?
+                </p>
+                <p>
+                  Aujourd'hui comme hier, se perpétuent les mœurs <br />
+                  Le sang ruissèle rouge, les larmes choient en chœur <br />
+                  L'horreur prospère noire, le mal reste vainqueur <br />
+                  Se meurt mon cœur, mais demain, demain s'ra meilleur!
+                </p>
+              </div>
             </div>
           </div>
         </div>
