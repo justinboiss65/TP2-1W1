@@ -72,7 +72,6 @@
           <a href="#guides" draggable="false">Guides</a>
           <a href="#poemes" draggable="false">Poèmes</a>
           <a href="#video" draggable="false">Vidéo</a>
-          <a href="#contact" draggable="false">Contact</a>
           <label for="modeSwitch">
             <ion-icon name="sunny-outline" id="sun"></ion-icon>
             <ion-icon name="sunny" id="sun-fill"></ion-icon>
@@ -494,26 +493,35 @@
           </div>
         </div>
       </section>
-      <section id="sec-contact">
-        <h2 id="contact">
-          <span><a href="#contact">#</a>Contact</span>
-        </h2>
-        <form>
-          <div id="form-name">
-            <label for="form-name-input">Nom:</label>
-            <input id="form-name-input" type="text" name="name" placeholder="Ahmed Boudjani" required />
+      <div id="right-buttons">
+        <div id="rb-contact">
+          <form>
+            <h3>Messagerie</h3>
+            <div id="form-name">
+              <label for="form-name-input">Nom:</label>
+              <input id="form-name-input" type="text" name="name" placeholder="Ahmed Boudjani" required />
+            </div>
+            <div id="form-email">
+              <label for="form-email-input">Adresse courriel:</label>
+              <input id="form-email-input" type="email" name="email" placeholder="exemple@exemple.fr" required />
+            </div>
+            <div id="form-message">
+              <label for="form-message-input">Message:</label>
+              <textarea id="form-message-input" name="text" id="form-textarea" required></textarea>
+            </div>
+            <input type="submit" value="Envoyer" aria-label="Envoyer" id="form-send" />
+          </form>
+          <div id="rb-contact-button">
+            <label for="rb-contact-button-check" id="rb-contact-button-label">
+              <ion-icon name="chatbox-outline"></ion-icon>
+            </label>
+            <input type="checkbox" id="rb-contact-button-check" />
           </div>
-          <div id="form-email">
-            <label for="form-email-input">Adresse courriel:</label>
-            <input id="form-email-input" type="email" name="email" placeholder="exemple@exemple.fr" required />
-          </div>
-          <div id="form-message">
-            <label for="form-message-input">Message</label>
-            <textarea id="form-message-input" name="text" id="form-textarea" required></textarea>
-          </div>
-          <input type="submit" value="Envoyer" aria-label="Envoyer" id="form-send" />
-        </form>
-      </section>
+        </div>
+        <a href="#propos" id="rb-top">
+          <ion-icon id="arrow-up" name="chevron-up-outline"></ion-icon>
+        </a>
+      </div>
     </main>
     <footer>
       <div id="footer-content">

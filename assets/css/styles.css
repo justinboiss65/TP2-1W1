@@ -52,6 +52,7 @@ main {
   max-width: 1920px;
   margin: auto;
   overflow: hidden;
+  position: relative;
 }
 body {
   background-color: var(--bg-color-1);
@@ -655,30 +656,93 @@ nav ion-icon:active {
   font-size: 22px;
 }
 
-/*------------------*/
-/*     CONTACT      */
-/*------------------*/
-#sec-contact form {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto auto auto;
-  grid-template-areas:
-    "form-name form-email"
-    "form-message form-message"
-    "form-send form-send";
-  width: 80%;
-  margin: auto;
-  gap: 40px 30px;
+/*--------------------*/
+/* BOUTONS DE DROITES */
+/*--------------------*/
+.rb-top-hidden {
+  display: none;
 }
-#sec-contact form * {
+
+#right-buttons {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  border-radius: 20px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  gap: 20px;
+  align-items: end;
+}
+#right-buttons ion-icon {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 2500px;
+  border: 3px solid var(--highlight);
+  background-color: var(--bg-color-2);
+  transition: 0s;
+}
+#right-buttons ion-icon:hover {
+  background: linear-gradient(var(--highlight-trans)), var(--bg-color-2);
+  color: var(--highlight);
+}
+#rb-contact {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+}
+#rb-contact form {
+  flex-direction: column;
+  gap: 30px;
+  width: 500px;
+  max-height: 60vh;
+  display: none;
+  padding: 30px;
+  background-color: var(--bg-color-2);
+  border: 3px solid var(--highlight);
+  border-radius: 20px 20px 0 20px;
+  overflow: scroll;
+  overscroll-behavior: none;
+}
+#rb-contact form * {
   display: block;
 }
-#sec-contact label {
+#rb-contact:has(#rb-contact-button-check:checked) form {
+  display: flex;
+}
+#rb-contact h3 {
+  font-size: 26px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  font-style: italic;
+}
+#rb-contact h3::before {
+  content: "";
+  margin-right: 40px;
+  height: 5px;
+  max-width: 600px;
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--line-color);
+}
+#rb-contact h3::after {
+  content: "";
+  margin-left: 40px;
+  height: 5px;
+  max-width: 600px;
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--line-color);
+}
+#rb-contact label {
   margin-bottom: 10px;
   font-size: 22px;
   font-weight: bold;
 }
-#sec-contact input {
+#rb-contact input {
   border-radius: 2500px;
   padding: 15px 20px;
   box-sizing: border-box;
@@ -688,17 +752,16 @@ nav ion-icon:active {
   outline: 3px solid var(--line-color);
   font-size: 20px;
 }
-#sec-contact input:hover,
-#sec-contact input:focus {
+#rb-contact input:hover,
+#rb-contact input:focus {
   outline: 3px solid var(--highlight);
 }
-#sec-contact textarea {
+#rb-contact textarea {
   border-radius: 20px;
   padding: 15px 20px;
   box-sizing: border-box;
   background: none;
   min-width: 100%;
-  width: 100%;
   max-width: 100%;
   min-height: 75px;
   height: 200px;
@@ -707,21 +770,17 @@ nav ion-icon:active {
   outline: 3px solid var(--line-color);
   font-size: 20px;
 }
-#sec-contact textarea:hover,
-#sec-contact textarea:focus {
+#rb-contact textarea:hover,
+#rb-contact textarea:focus {
   outline: 3px solid var(--highlight);
 }
-#form-name {
-  grid-area: form-name;
-}
-#form-email {
-  grid-area: form-email;
+#rb-contact #rb-contact-button-check {
+  display: none;
 }
 #form-message {
-  grid-area: form-message;
+  max-width: 500px;
 }
 #form-send {
-  grid-area: form-send;
   outline: 3px solid var(--highlight) !important;
   font-size: 22px;
   font-weight: bold;
@@ -729,7 +788,7 @@ nav ion-icon:active {
   transition:
     background-color 0.4s,
     all 0.2s;
-  margin-top: 20px;
+  margin-top: 10px;
 }
 #form-send:hover {
   color: var(--highlight);
@@ -740,6 +799,17 @@ nav ion-icon:active {
   transition:
     background-color 0.1s,
     all 0.2s;
+}
+#rb-contact:has(#rb-contact-button-check:checked) ion-icon {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  background-color: var(--highlight);
+  color: var(--text-color);
+}
+#rb-contact-button-label {
+  margin: 0 !important;
+  height: 66px;
+  display: block;
 }
 
 /*------------------*/
