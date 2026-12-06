@@ -415,7 +415,7 @@ nav ion-icon:active {
   height: 565px;
   border-radius: 20px;
   position: relative;
-  box-shadow: 0 0 0 5px var(--text-color);
+  box-shadow: 0 0 0 5px var(--line-color);
 }
 .guides-thumbnails img {
   width: 100%;
@@ -801,12 +801,14 @@ footer {
 }
 #footer-socials ion-icon:hover {
   box-shadow: 0px 0px 0px 3px var(--highlight);
-  padding: 12px;
+  padding: 9px;
   margin: 0px;
   box-sizing: border-box;
   border-radius: 2500px;
   color: var(--highlight);
   background-color: var(--highlight-trans);
+  width: 46px;
+  height: 46px;
 }
 #footer-socials ion-icon:active {
   background-color: var(--highlight);
