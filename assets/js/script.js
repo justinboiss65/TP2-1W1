@@ -1,3 +1,5 @@
+// Ce script a été entièrement écrit par moi, Justin Boissonneault, en me basant sur les conceptes vu en 1J1
+
 let header = document.querySelector("header");
 let topButton = document.getElementById("rb-top");
 
