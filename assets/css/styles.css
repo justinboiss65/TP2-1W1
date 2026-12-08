@@ -557,8 +557,8 @@ nav ion-icon:active {
 }
 
 #poemeGallery {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 30px;
   width: 100%;
   overflow: hidden;
@@ -769,6 +769,12 @@ nav ion-icon:active {
   margin-bottom: 10px;
   font-size: 22px;
   font-weight: bold;
+}
+#rb-contact label:not(#rb-contact-button-label)::after {
+  content: "*";
+  margin-left: 4px;
+  display: inline;
+  color: var(--highlight);
 }
 #rb-contact input {
   border-radius: 2500px;
