@@ -125,6 +125,21 @@ a {
   text-decoration: none;
 }
 
+.a-blank {
+  font-weight: bold;
+}
+.a-blank ion-icon {
+  margin-left: -16px;
+  opacity: 0;
+}
+.a-blank:hover {
+  text-decoration: underline;
+}
+.a-blank:hover ion-icon {
+  margin-left: 3px;
+  opacity: 1;
+}
+
 /*------------------*/
 /*      HEADER      */
 /*------------------*/
@@ -580,6 +595,7 @@ nav ion-icon:active {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
 }
 #video-caption:not(:has(input:checked)) #video-details {
   display: none;
@@ -652,9 +668,16 @@ nav ion-icon:active {
   background-color: var(--bg-color-2);
   padding: 20px 40px;
   border-radius: 20px;
+  box-sizing: border-box;
+  width: 100%;
 }
 #video-details p {
   font-size: 22px;
+}
+#video-details p:nth-child(1) {
+  color: var(--highlight);
+  font-style: italic;
+  margin-bottom: 20px;
 }
 
 /*--------------------*/
@@ -765,7 +788,7 @@ nav ion-icon:active {
   min-width: 100%;
   max-width: 100%;
   min-height: 75px;
-  height: 200px;
+  height: 75px;
   max-height: 400px;
   border: none;
   outline: 3px solid var(--line-color);
@@ -819,7 +842,7 @@ nav ion-icon:active {
 footer {
   margin: 100px auto 0;
   background-color: var(--bg-color-2);
-  box-shadow: 0 0 35px 35px var(--highlight);
+  box-shadow: 0 0 15px 15px var(--highlight);
   width: 100%;
 }
 
@@ -908,7 +931,8 @@ footer {
 }
 #footer-credits a {
   color: #ddfafb;
-}
-#footer-credits a:hover {
-  text-decoration: underline;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
 }
