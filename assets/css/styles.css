@@ -127,6 +127,10 @@ a {
 
 .a-blank {
   font-weight: bold;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
 }
 .a-blank ion-icon {
   margin-left: -16px;
@@ -931,8 +935,4 @@ footer {
 }
 #footer-credits a {
   color: #ddfafb;
-  display: inline-flex;
-  flex-direction: row;
-  align-items: center;
-  width: fit-content;
 }
